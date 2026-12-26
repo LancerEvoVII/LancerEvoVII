@@ -1,4 +1,4 @@
-<h2 align="center">Willkommen! Welcome! Bienvenue! Добро пожаловать!🪆</h3>
+<h2 align="center">Willkommen! Welcome! Bienvenue! Добро пожаловать! 你好!</h3>
 
 My name is Philipp, I am a 1st Semester Student of Biotechnologies and Instrumentation Engineering at HSBI.
 I am constantly trying to develop new skills and I am interested in all kinds of projects!
@@ -15,6 +15,6 @@ I am constantly trying to develop new skills and I am interested in all kinds of
 - Completing my Bachelor's Degree with an average of 1,5 or better
 - Releasing a playable and fully fleshed out build of my strategy game
 - Securing an internship in Computational Biology or Computational Chemistry
-- Persuing my Master's degree at a Top 50 QS Ranked University in Scientic Computing, Computational Sciences, Material Science, Microelectronics, Nanotechnology or Bioprocess Engineering
+- Persuing my Master's degree at a Top 50 QS Ranked University in Scientific Computing, Computational Sciences, Material Science, Microelectronics, Nanotechnology or Bioprocess Engineering
 - Becoming fluent in Chinese, Japanese and Korean, while improving my French and Russian
 
